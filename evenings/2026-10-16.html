@@ -260,6 +260,7 @@ footer { color:var(--faint); font-size:11px; letter-spacing:.14em; text-transfor
 .toon + .cap { color:var(--faint); font-size:12px; margin-top:10px; }
 .vids { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
 @media (max-width:760px) { .vids { grid-template-columns:1fr; } }
+.vids:not(.shorts) > :only-child { grid-column:1 / -1; }
 .vids.shorts { grid-template-columns:repeat(4, 1fr); }
 @media (max-width:760px) { .vids.shorts { grid-template-columns:1fr 1fr; } }
 .vid.tall { aspect-ratio:9/16; }
